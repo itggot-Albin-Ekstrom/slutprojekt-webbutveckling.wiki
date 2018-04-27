@@ -9,3 +9,9 @@
 ### Information om katthemmet samt hur man hittar ditt.
 
 ### Frågor och svar sidan där det står lite anmäla frågor samt svaren på de frågorna.
+
+### Kattgalleri en sida med bilder å katter 
+
+### abdotera katter en sida där man adoptera katterna 
+
+### Lämna katt en sida där man kan lämna sin katt till katthemet 
