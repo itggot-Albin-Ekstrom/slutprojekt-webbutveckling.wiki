@@ -1,3 +1,14 @@
+# 2018-05-04
+* Vad jag har gjort 
+Jag har lagt grunden till större delen av min hemsida 
+
+*vad gick bra/dåligt 
+Jag hade glömt av en del så jag var tvungen att komma ihåg en del saker jag behövde samt att jag fastande när min css in vill funka vilket ledde till att jag fick mindre arbete gjort idag än vad jag hade velat. Utöver det så gick det helt okej 
+
+* Nästa gång ¨
+Ska jag fortsätta arbeta med koden och förhoppningsvis blir klar med en del sidor.
+
+
 # 2018-04-27
 * Vad jag har gjort 
 Jag har gjort klart min planering
