@@ -13,7 +13,7 @@ Ska jag fortsätta arbeta med koden och förhoppningsvis blir klar med en del si
 * Vad jag har gjort 
 Jag har gjort klart min planering
 
-*vad gick bra/dåligt 
+* vad gick bra/dåligt 
 Idag var en produktiv lektion där jag fick hela min planering gjord. Jag hade önskat att jag hade varit klar med den tidigare än vad jag var 
 
 * Nästa gång 
