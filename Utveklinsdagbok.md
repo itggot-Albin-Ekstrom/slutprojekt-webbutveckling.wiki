@@ -1,3 +1,13 @@
+# 2018-05-08
+* Vad jag har gjort 
+jag har försökt att få min bilder att ligga på den platsen jag vill ha de på. 
+
+* vad gick bra/dåligt 
+det gick inte så vidare den här gången det jag försökte 
+göra lyckades jag inte med under hela lektionen så jag måste göra det senare.
+* Nästa gång 
+nästa gång ska jag fortsätta att försöka att fixa min bilder och om jag blir klar börja på nästa sida.
+
 # 2018-05-04
 * Vad jag har gjort 
 Jag har lagt grunden till större delen av min hemsida 
