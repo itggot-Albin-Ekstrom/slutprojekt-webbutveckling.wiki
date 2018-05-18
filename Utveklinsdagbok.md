@@ -1,3 +1,13 @@
+# 2018-05-18
+* Vad jag har gjort 
+jag har gjort allt arbete för att få den första sidan att se ut som den ska så nu borde det vara ganska enkelt att göra resten av hemsidan.
+
+* vad gick bra/dåligt 
+allt gick ganska bra idag och allt rulla på utan problem så jag är ganska nöjd med mitt arbete som jag har gjort idag men jag önskar att jag hade löst ett problem jag hade lite tidigare så jag hade kunnat fått ännu mera gjort idag. 
+
+* Nästa gång 
+nästa gång ska jag bra gör några små saker på första sidan sedan är det dags att göra resten av sidorna.
+
 # 2018-05-08
 * Vad jag har gjort 
 jag har försökt att få min bilder att ligga på den platsen jag vill ha de på. 
@@ -5,6 +15,7 @@ jag har försökt att få min bilder att ligga på den platsen jag vill ha de p�
 * vad gick bra/dåligt 
 det gick inte så vidare den här gången det jag försökte 
 göra lyckades jag inte med under hela lektionen så jag måste göra det senare.
+
 * Nästa gång 
 nästa gång ska jag fortsätta att försöka att fixa min bilder och om jag blir klar börja på nästa sida.
 
