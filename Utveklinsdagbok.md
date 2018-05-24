@@ -1,3 +1,13 @@
+# 2018-05-25
+* Vad jag har gjort 
+Jag har gjort klart tre sidor samt arbetat med Photoshop för att få in lite bilder på hemsidan.
+
+* vad gick bra/dåligt 
+det gick ganska bra idag det ända problemet jag hade var att jag hade glömt av hur man använde Photoshop men efter ett tag så kom jag på det och kunde fortsätta.
+
+* Nästa gång 
+Nästa gångs så ska jag göra resten av sidorna.
+
 # 2018-05-18
 * Vad jag har gjort 
 jag har gjort allt arbete för att få den första sidan att se ut som den ska så nu borde det vara ganska enkelt att göra resten av hemsidan.
