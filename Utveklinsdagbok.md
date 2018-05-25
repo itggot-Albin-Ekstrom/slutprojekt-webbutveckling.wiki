@@ -1,3 +1,13 @@
+# 2018-05-25 klockan 23:54
+* Vad jag har gjort 
+jag har gjort klar allt som jag skulle göra 
+
+* vad gick bra/dåligt 
+det gick bra den sista saker för utom ett par små saker, det första var att den av sidorna sluta fungera när jag hade gjort klart allt och jag hade inte tiden att fixa den så jag var tvungen att lämna in den med en icke fungerande sida samt att jag inte han lägga till de sista fyra bilderna på sidan adoptera en katt men för utom det så tycker jag att det har gått väldigt bra den här gången.
+
+* Nästa gång 
+inget är klar 
+
 # 2018-05-25 klockan 13:55
 * Vad jag har gjort 
 jag har gjort klart desktop versionen ska bara Lägga till några extra bilder 
