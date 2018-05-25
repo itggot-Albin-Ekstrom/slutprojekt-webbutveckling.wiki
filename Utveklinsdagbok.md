@@ -1,3 +1,15 @@
+# 2018-05-25 klockan 13:55
+* Vad jag har gjort 
+jag har gjort klart desktop versionen ska bara Lägga till några extra bilder 
+
+* vad gick bra/dåligt 
+kan inte säga att något har gått dåligt idag utan allt har rullat på ganska bra idag utan några problem. Jag har blivit klar med ganska mycket och är nöjd med mitt arbete.
+
+
+* Nästa gång 
+det sista jag ska göra är att göra klart mobilsidan innan jag är klar.
+
+
 # 2018-05-25
 * Vad jag har gjort 
 Jag har gjort klart tre sidor samt arbetat med Photoshop för att få in lite bilder på hemsidan.
